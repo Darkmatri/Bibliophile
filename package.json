@@ -1,16 +1,17 @@
 {
-  "homepage": "https://Darkmatri.github.io/Bibliophile",
   "name": "books",
   "version": "0.1.0",
   "private": true,
+  "homepage": "https://darkmatri.github.io/Bibliophile/",
   "dependencies": {
-    "homepage": "https://Darkmatri.github.io/Bibliophile",
     "@fortawesome/fontawesome-svg-core": "^6.4.0",
     "@fortawesome/free-solid-svg-icons": "^6.4.0",
     "@fortawesome/react-fontawesome": "^0.2.0",
     "@testing-library/jest-dom": "^5.16.5",
     "@testing-library/react": "^13.4.0",
     "@testing-library/user-event": "^13.5.0",
+    "ajv": "^8.20.0",
+    "ajv-keywords": "^5.1.0",
     "axios": "^1.3.4",
     "cors": "^2.8.5",
     "express": "^4.18.2",
@@ -30,7 +31,7 @@
   },
   "scripts": {
     "predeploy": "npm run build",
-    "deploy": "gh-pages -d build",
+    "deploy": "gh-pages-clean && gh-pages -d build",
     "start": "react-scripts start",
     "build": "react-scripts build",
     "test": "react-scripts test",
@@ -53,5 +54,8 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
+  },
+  "devDependencies": {
+    "gh-pages": "^6.3.0"
   }
 }
